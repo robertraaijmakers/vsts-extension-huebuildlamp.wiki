@@ -22,4 +22,4 @@ In the SMTP Section fill the following fields:
 * **Use SSL** - Most SMTP servers use SSL these days.
 
 In the Control Options section:
-* Always Run - Set this to true, this is needed to run the script **always**, also when the build fails. When this is not turned on, your lamps will not turn Red directly.
+* [x] Always Run - Set this to true, this is needed to run the script **always**, also when the build fails. When this is not turned on, your lamps will not turn Red directly.

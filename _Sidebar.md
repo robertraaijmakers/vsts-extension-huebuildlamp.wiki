@@ -1,4 +1,4 @@
 * [Home](https://github.com/robertraaijmakers/vsts-extension-huebuildlamp/wiki)
-* [Get Started](https://github.com/robertraaijmakers/vsts-extension-huebuildlamp/wiki/Getting-Started)
+* [Get Started](https://github.com/robertraaijmakers/vsts-extension-huebuildlamp/wiki/Get-Started)
 * How To's
     * [Set-up Build Step](https://github.com/robertraaijmakers/vsts-extension-huebuildlamp/wiki/How-To-Setup-Build-Step)

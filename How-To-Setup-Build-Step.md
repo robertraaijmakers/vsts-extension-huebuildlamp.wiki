@@ -1,7 +1,7 @@
 #Prerequisites
 Before using the build step in your builds. Make sure you have set-up your lights and IFTTT accordingly. For more details, on how my set-up works, check this page. (TODO: make manual with set-up of IFTTT and Philips Hue).
 
-#1. Add the task to your workflow
+#1. Set some build settings
 Go to the Build tab of your Project and click an existing Build Definition. Set the following settings to get started:
 * Variables - Create a new variable called hue.smtp.password and make it private (click the lock behind the input field). Enter the password for your smtp account.
 * Options - Select the: Allow Scripts to Access OAuth Token option.

@@ -5,5 +5,6 @@ The VSTS Hue Build Lamp step provides a simple and quick way to setup an easy fe
 You can find the latest stable version of the VSTS Extension tasks on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=robertraaijmakers.HueBuildLamp).
 
 #How To's
-* [Set-up the build step](https://github.com/robertraaijmakers/vsts-extension-huebuildlamp/wiki/How-To-Setup-Build-Step)
+* [Set-up build step](https://github.com/robertraaijmakers/vsts-extension-huebuildlamp/wiki/How-To-Setup-Build-Step)
+* [Set-up IFTTT](https://github.com/robertraaijmakers/vsts-extension-huebuildlamp/wiki/How-To-Setup-IFTTT)
 
